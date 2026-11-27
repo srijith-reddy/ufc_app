@@ -2,7 +2,7 @@
   "event": 335,
   "event_id": "ufc-335",
   "event_number": 335,
-  "scraped_at": "2026-11-26T16:26:46.154340",
+  "scraped_at": "2026-11-27T16:11:59.078259",
   "source": "https://the-odds-api.com",
   "odds": {
     "charles oliveira": [
@@ -10,7 +10,6 @@
       -161,
       -160,
       -155,
-      -149,
       -148,
       -145
     ],
@@ -21,7 +20,6 @@
       124,
       125,
       126,
-      127,
       135
     ]
   },
@@ -32,61 +30,55 @@
       "quotes": [
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-11-26T16:26:33Z",
+          "last_update": "2026-11-27T16:11:35Z",
           "fighter_a_price": -148,
           "fighter_b_price": 124
         },
         {
-          "sportsbook": "BetOnline.ag",
-          "last_update": "2026-11-26T16:25:57Z",
-          "fighter_a_price": -149,
-          "fighter_b_price": 127
-        },
-        {
           "sportsbook": "BetRivers",
-          "last_update": "2026-11-26T16:26:09Z",
+          "last_update": "2026-11-27T16:11:35Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-11-26T16:26:08Z",
+          "last_update": "2026-11-27T16:10:08Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-11-26T16:26:31Z",
+          "last_update": "2026-11-27T16:11:41Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-11-26T16:26:11Z",
+          "last_update": "2026-11-27T16:10:39Z",
           "fighter_a_price": -155,
           "fighter_b_price": 125
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-11-26T16:26:10Z",
+          "last_update": "2026-11-27T16:11:10Z",
           "fighter_a_price": -162,
           "fighter_b_price": 126
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2026-11-26T16:26:09Z",
+          "last_update": "2026-11-27T16:11:35Z",
           "fighter_a_price": -161,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-11-26T16:25:49Z",
+          "last_update": "2026-11-27T16:10:37Z",
           "fighter_a_price": -145,
           "fighter_b_price": 115
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-11-26T16:26:11Z",
+          "last_update": "2026-11-27T16:11:36Z",
           "fighter_a_price": -160,
           "fighter_b_price": 135
         }
