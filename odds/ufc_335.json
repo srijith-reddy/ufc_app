@@ -2,7 +2,7 @@
   "event": 335,
   "event_id": "ufc-335",
   "event_number": 335,
-  "scraped_at": "2026-12-02T01:17:08.373027",
+  "scraped_at": "2026-12-03T06:18:44.767316",
   "source": "https://the-odds-api.com",
   "odds": {
     "charles oliveira": [
@@ -10,15 +10,44 @@
       -161,
       -155,
       -142,
-      -140
+      -140,
+      -135
     ],
     "diego lopes": [
       110,
+      116,
       120,
       123,
       125,
       126,
       130
+    ],
+    "brandon moreno": [
+      -225,
+      -220
+    ],
+    "charles johnson": [
+      185
+    ],
+    "kyler phillips": [
+      225,
+      228
+    ],
+    "ethyn ewing": [
+      -278,
+      -275
+    ],
+    "jacqueline cavalcanti": [
+      120
+    ],
+    "michelle montague": [
+      -140
+    ],
+    "quentin pasley": [
+      -400
+    ],
+    "junior tafa": [
+      319
     ]
   },
   "books": {
@@ -28,57 +57,123 @@
       "quotes": [
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
+          "last_update": "2026-12-03T06:18:04Z",
           "fighter_a_price": -142,
           "fighter_b_price": 120
         },
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -135,
+          "fighter_b_price": 116
+        },
+        {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
+          "last_update": "2026-12-03T06:17:50Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -155,
           "fighter_b_price": 125
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": -162,
           "fighter_b_price": 126
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -161,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
+          "last_update": "2026-12-03T06:18:00Z",
           "fighter_a_price": -140,
           "fighter_b_price": 110
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
+          "last_update": "2026-12-03T06:18:39Z",
           "fighter_a_price": -155,
           "fighter_b_price": 130
+        }
+      ]
+    },
+    "brandon moreno-vs-charles johnson": {
+      "fighter_a": "BRANDON MORENO",
+      "fighter_b": "CHARLES JOHNSON",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -220,
+          "fighter_b_price": 185
+        },
+        {
+          "sportsbook": "DraftKings",
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": -225,
+          "fighter_b_price": 185
+        }
+      ]
+    },
+    "kyler phillips-vs-ethyn ewing": {
+      "fighter_a": "KYLER PHILLIPS",
+      "fighter_b": "ETHYN EWING",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": 228,
+          "fighter_b_price": -275
+        },
+        {
+          "sportsbook": "DraftKings",
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": 225,
+          "fighter_b_price": -278
+        }
+      ]
+    },
+    "jacqueline cavalcanti-vs-michelle montague": {
+      "fighter_a": "JACQUELINE CAVALCANTI",
+      "fighter_b": "MICHELLE MONTAGUE",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": 120,
+          "fighter_b_price": -140
+        }
+      ]
+    },
+    "quentin pasley-vs-junior tafa": {
+      "fighter_a": "QUENTIN PASLEY",
+      "fighter_b": "JUNIOR TAFA",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -400,
+          "fighter_b_price": 319
         }
       ]
     }

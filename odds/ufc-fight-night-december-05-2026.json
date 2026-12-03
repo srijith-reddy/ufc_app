@@ -2,126 +2,128 @@
   "event": "ufc-fight-night-december-05-2026",
   "event_id": "ufc-fight-night-december-05-2026",
   "event_number": null,
-  "scraped_at": "2026-12-02T01:17:08.394170",
+  "scraped_at": "2026-12-03T06:18:44.801316",
   "source": "https://the-odds-api.com",
   "odds": {
     "israel adesanya": [
-      -180,
-      -178,
-      -168,
       -166,
-      -165,
-      -160
+      -165
     ],
     "shara magomedov": [
       130,
-      132,
-      134,
-      135,
-      138,
-      140,
-      142,
-      150
+      135
     ],
     "luke riley": [
-      -140,
-      -137,
-      -133,
+      -135,
       -132,
       -130,
-      -125
+      -128,
+      -125,
+      -122
     ],
     "gabriel santos": [
+      -105,
+      -103,
       100,
-      102,
+      104,
       105,
       107,
-      110,
-      112
+      110
     ],
     "levan chokheli": [
       125,
-      128,
+      130,
+      133,
       134,
       135,
       136,
+      137,
+      138,
       140
     ],
     "islam dulatov": [
-      -174,
-      -172,
+      -178,
+      -175,
       -170,
       -167,
-      -166,
       -165,
+      -162,
+      -161,
       -160,
       -155
     ],
     "mairon santos": [
-      235,
-      242,
+      240,
       250,
       255,
       260,
       264,
-      270,
       275
     ],
     "akbar abdullaev": [
-      -357,
-      -345,
-      -340,
+      -370,
+      -350,
       -335,
-      -330,
       -325,
-      -320,
-      -305
+      -323,
+      -320
     ],
     "magomed tuchalov": [
-      -204,
-      -188,
+      -200,
       -185,
       -180,
-      -175
+      -172,
+      -170
     ],
     "ion cutelaba": [
+      137,
+      140,
+      142,
       143,
       145,
-      146,
-      148,
+      147,
       150,
+      153,
+      154,
       155
     ],
     "uran satybaldiev": [
       -154,
       -150,
-      -146,
+      -149,
+      -148,
+      -147,
       -145,
-      -142,
-      -140,
-      -135
+      -143
     ],
     "ivan gnizditskiy": [
-      105,
-      114,
       115,
+      116,
+      118,
       120,
-      125
+      122,
+      124,
+      125,
+      127
     ],
     "modestino rodrigues": [
-      100,
+      -102,
       105,
+      108,
       110,
       118
     ],
     "matthieu duclos": [
       -150,
-      -130,
-      -125
+      -135,
+      -128,
+      -125,
+      -123
     ],
     "bruno silva": [
       100,
       104,
+      105,
       108,
       110,
       115,
@@ -132,15 +134,25 @@
       -141,
       -135,
       -134,
-      -130
+      -130,
+      -128
     ],
     "anvarbek daniyalbekov": [
+      -250,
       -245,
-      -230
+      -240,
+      -238,
+      -235
     ],
     "robert bryczek": [
+      180,
       186,
-      190
+      188,
+      190,
+      194,
+      195,
+      197,
+      205
     ]
   },
   "books": {
@@ -149,62 +161,14 @@
       "fighter_b": "SHARA MAGOMEDOV",
       "quotes": [
         {
-          "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
-          "fighter_a_price": -160,
-          "fighter_b_price": 134
-        },
-        {
-          "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
-          "fighter_a_price": -165,
-          "fighter_b_price": 132
-        },
-        {
-          "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
-          "fighter_a_price": -165,
-          "fighter_b_price": 132
-        },
-        {
-          "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
-          "fighter_a_price": -165,
-          "fighter_b_price": 132
-        },
-        {
-          "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
-          "fighter_a_price": -165,
+          "sportsbook": "FanDuel",
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": -166,
           "fighter_b_price": 130
         },
         {
-          "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
-          "fighter_a_price": -166,
-          "fighter_b_price": 140
-        },
-        {
-          "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
-          "fighter_a_price": -178,
-          "fighter_b_price": 138
-        },
-        {
-          "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": -168,
-          "fighter_b_price": 142
-        },
-        {
-          "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
-          "fighter_a_price": -180,
-          "fighter_b_price": 150
-        },
-        {
-          "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
           "fighter_a_price": -165,
           "fighter_b_price": 135
         }
@@ -215,70 +179,82 @@
       "fighter_b": "GABRIEL SANTOS",
       "quotes": [
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -122,
+          "fighter_b_price": 105
+        },
+        {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
-          "fighter_a_price": -137,
-          "fighter_b_price": 102
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -128,
+          "fighter_b_price": -103
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": -135,
+          "fighter_b_price": 110
         },
         {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": -133,
-          "fighter_b_price": 112
-        },
-        {
-          "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
+          "last_update": "2026-12-03T06:17:23Z",
           "fighter_a_price": -130,
           "fighter_b_price": 110
         },
         {
+          "sportsbook": "BetUS",
+          "last_update": "2026-12-03T06:17:46Z",
+          "fighter_a_price": -125,
+          "fighter_b_price": 105
+        },
+        {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
+          "last_update": "2026-12-03T06:18:04Z",
           "fighter_a_price": -125,
           "fighter_b_price": 105
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
-          "fighter_a_price": -140,
-          "fighter_b_price": 110
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": -132,
+          "fighter_b_price": 104
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": -132,
           "fighter_b_price": 107
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -132,
           "fighter_b_price": 107
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
+          "last_update": "2026-12-03T06:17:50Z",
           "fighter_a_price": -132,
           "fighter_b_price": 107
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
-          "fighter_a_price": -130,
-          "fighter_b_price": 110
-        },
-        {
-          "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
-          "fighter_a_price": -130,
+          "last_update": "2026-12-03T06:18:39Z",
+          "fighter_a_price": -125,
           "fighter_b_price": 105
         },
         {
-          "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
-          "fighter_a_price": -130,
+          "sportsbook": "Hard Rock Bet",
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -125,
           "fighter_b_price": 100
+        },
+        {
+          "sportsbook": "BetAnything",
+          "last_update": "2026-12-03T06:18:00Z",
+          "fighter_a_price": -125,
+          "fighter_b_price": -105
         }
       ]
     },
@@ -287,68 +263,80 @@
       "fighter_b": "ISLAM DULATOV",
       "quotes": [
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": 137,
+          "fighter_b_price": -161
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": 135,
+          "fighter_b_price": -165
+        },
+        {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
-          "fighter_a_price": 128,
-          "fighter_b_price": -172
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": 130,
+          "fighter_b_price": -175
         },
         {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": 135,
-          "fighter_b_price": -160
+          "last_update": "2026-12-03T06:17:23Z",
+          "fighter_a_price": 133,
+          "fighter_b_price": -155
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
-          "fighter_a_price": 136,
-          "fighter_b_price": -174
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": 138,
+          "fighter_b_price": -178
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
+          "last_update": "2026-12-03T06:17:46Z",
           "fighter_a_price": 134,
           "fighter_b_price": -160
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
-          "fighter_a_price": 140,
-          "fighter_b_price": -166
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": 136,
+          "fighter_b_price": -162
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": 135,
           "fighter_b_price": -167
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": 135,
           "fighter_b_price": -167
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
+          "last_update": "2026-12-03T06:17:50Z",
           "fighter_a_price": 135,
           "fighter_b_price": -167
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
+          "last_update": "2026-12-03T06:18:39Z",
           "fighter_a_price": 140,
           "fighter_b_price": -170
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": 135,
           "fighter_b_price": -165
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
+          "last_update": "2026-12-03T06:18:00Z",
           "fighter_a_price": 125,
           "fighter_b_price": -155
         }
@@ -359,70 +347,82 @@
       "fighter_b": "AKBAR ABDULLAEV",
       "quotes": [
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": 264,
+          "fighter_b_price": -323
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": 275,
+          "fighter_b_price": -350
+        },
+        {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
-          "fighter_a_price": 242,
-          "fighter_b_price": -357
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": 250,
+          "fighter_b_price": -370
         },
         {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": 270,
-          "fighter_b_price": -330
+          "last_update": "2026-12-03T06:17:23Z",
+          "fighter_a_price": 260,
+          "fighter_b_price": -320
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
-          "fighter_a_price": 250,
-          "fighter_b_price": -340
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": 255,
+          "fighter_b_price": -350
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
+          "last_update": "2026-12-03T06:17:46Z",
           "fighter_a_price": 264,
           "fighter_b_price": -325
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
-          "fighter_a_price": 275,
-          "fighter_b_price": -345
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": 260,
+          "fighter_b_price": -325
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": 255,
           "fighter_b_price": -335
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": 255,
           "fighter_b_price": -335
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
+          "last_update": "2026-12-03T06:17:50Z",
           "fighter_a_price": 255,
           "fighter_b_price": -335
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
+          "last_update": "2026-12-03T06:18:39Z",
           "fighter_a_price": 250,
           "fighter_b_price": -320
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": 260,
           "fighter_b_price": -325
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
-          "fighter_a_price": 235,
-          "fighter_b_price": -305
+          "last_update": "2026-12-03T06:18:00Z",
+          "fighter_a_price": 240,
+          "fighter_b_price": -320
         }
       ]
     },
@@ -431,70 +431,82 @@
       "fighter_b": "ION CUTELABA",
       "quotes": [
         {
-          "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
-          "fighter_a_price": -204,
-          "fighter_b_price": 148
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -180,
+          "fighter_b_price": 153
         },
         {
-          "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": -175,
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": -185,
           "fighter_b_price": 150
         },
         {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -185,
+          "fighter_b_price": 137
+        },
+        {
+          "sportsbook": "Bovada",
+          "last_update": "2026-12-03T06:17:23Z",
+          "fighter_a_price": -172,
+          "fighter_b_price": 147
+        },
+        {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
-          "fighter_a_price": -188,
-          "fighter_b_price": 146
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": -200,
+          "fighter_b_price": 154
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
+          "last_update": "2026-12-03T06:17:46Z",
           "fighter_a_price": -180,
           "fighter_b_price": 150
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
-          "fighter_a_price": -175,
-          "fighter_b_price": 145
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": -170,
+          "fighter_b_price": 142
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": -180,
           "fighter_b_price": 143
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -180,
           "fighter_b_price": 143
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
+          "last_update": "2026-12-03T06:17:50Z",
           "fighter_a_price": -180,
           "fighter_b_price": 143
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
+          "last_update": "2026-12-03T06:18:39Z",
           "fighter_a_price": -185,
           "fighter_b_price": 155
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -180,
           "fighter_b_price": 145
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
-          "fighter_a_price": -180,
-          "fighter_b_price": 150
+          "last_update": "2026-12-03T06:18:00Z",
+          "fighter_a_price": -170,
+          "fighter_b_price": 140
         }
       ]
     },
@@ -504,69 +516,81 @@
       "quotes": [
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
-          "fighter_a_price": -135,
-          "fighter_b_price": 114
+          "last_update": "2026-12-03T06:17:46Z",
+          "fighter_a_price": -145,
+          "fighter_b_price": 122
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
-          "fighter_a_price": -146,
-          "fighter_b_price": 114
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": -150,
+          "fighter_b_price": 118
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -154,
           "fighter_b_price": 115
         },
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -149,
+          "fighter_b_price": 127
+        },
+        {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": -145,
-          "fighter_b_price": 125
+          "last_update": "2026-12-03T06:17:23Z",
+          "fighter_a_price": -147,
+          "fighter_b_price": 127
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
-          "fighter_a_price": -142,
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": -148,
+          "fighter_b_price": 124
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": -145,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
-          "fighter_a_price": -150,
-          "fighter_b_price": 120
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": -143,
+          "fighter_b_price": 116
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
-          "fighter_a_price": -150,
-          "fighter_b_price": 120
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -143,
+          "fighter_b_price": 116
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
-          "fighter_a_price": -150,
-          "fighter_b_price": 120
+          "last_update": "2026-12-03T06:17:50Z",
+          "fighter_a_price": -143,
+          "fighter_b_price": 116
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": -150,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
-          "fighter_a_price": -135,
-          "fighter_b_price": 105
+          "last_update": "2026-12-03T06:18:00Z",
+          "fighter_a_price": -145,
+          "fighter_b_price": 115
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
-          "fighter_a_price": -140,
-          "fighter_b_price": 120
+          "last_update": "2026-12-03T06:18:39Z",
+          "fighter_a_price": -150,
+          "fighter_b_price": 125
         }
       ]
     },
@@ -575,34 +599,46 @@
       "fighter_b": "MATTHIEU DUCLOS",
       "quotes": [
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": 105,
+          "fighter_b_price": -123
+        },
+        {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": 110,
-          "fighter_b_price": -130
+          "last_update": "2026-12-03T06:17:23Z",
+          "fighter_a_price": 108,
+          "fighter_b_price": -128
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": 118,
           "fighter_b_price": -150
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
+          "last_update": "2026-12-03T06:17:46Z",
           "fighter_a_price": 105,
           "fighter_b_price": -125
         },
         {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": 110,
+          "fighter_b_price": -135
+        },
+        {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
+          "last_update": "2026-12-03T06:18:39Z",
           "fighter_a_price": 105,
           "fighter_b_price": -125
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
-          "fighter_a_price": 100,
-          "fighter_b_price": -130
+          "last_update": "2026-12-03T06:18:00Z",
+          "fighter_a_price": -102,
+          "fighter_b_price": -128
         }
       ]
     },
@@ -611,68 +647,80 @@
       "fighter_b": "JAFEL FILHO",
       "quotes": [
         {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": 110,
+          "fighter_b_price": -128
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": 110,
+          "fighter_b_price": -135
+        },
+        {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-02T01:16:41Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": 104,
           "fighter_b_price": -141
         },
         {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
+          "last_update": "2026-12-03T06:17:23Z",
           "fighter_a_price": 110,
           "fighter_b_price": -130
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": 118,
           "fighter_b_price": -150
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
+          "last_update": "2026-12-03T06:17:46Z",
           "fighter_a_price": 110,
           "fighter_b_price": -130
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
+          "last_update": "2026-12-03T06:18:04Z",
           "fighter_a_price": 110,
           "fighter_b_price": -130
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-02T01:16:24Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": 108,
           "fighter_b_price": -134
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-02T01:16:25Z",
+          "last_update": "2026-12-03T06:18:16Z",
           "fighter_a_price": 108,
           "fighter_b_price": -134
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-02T01:16:51Z",
+          "last_update": "2026-12-03T06:17:50Z",
           "fighter_a_price": 108,
           "fighter_b_price": -134
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-02T01:16:54Z",
+          "last_update": "2026-12-03T06:18:39Z",
           "fighter_a_price": 115,
           "fighter_b_price": -135
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-02T01:16:27Z",
-          "fighter_a_price": 110,
-          "fighter_b_price": -135
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": 105,
+          "fighter_b_price": -130
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-02T01:16:23Z",
+          "last_update": "2026-12-03T06:18:00Z",
           "fighter_a_price": 100,
           "fighter_b_price": -130
         }
@@ -684,27 +732,69 @@
       "quotes": [
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-02T01:16:34Z",
-          "fighter_a_price": -230,
-          "fighter_b_price": 190
+          "last_update": "2026-12-03T06:18:04Z",
+          "fighter_a_price": -238,
+          "fighter_b_price": 195
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-02T01:16:35Z",
+          "last_update": "2026-12-03T06:18:15Z",
           "fighter_a_price": -245,
           "fighter_b_price": 186
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-02T01:17:04Z",
-          "fighter_a_price": -230,
-          "fighter_b_price": 190
+          "last_update": "2026-12-03T06:17:46Z",
+          "fighter_a_price": -235,
+          "fighter_b_price": 194
         },
         {
           "sportsbook": "Bovada",
-          "last_update": "2026-12-02T01:15:48Z",
-          "fighter_a_price": -230,
+          "last_update": "2026-12-03T06:17:23Z",
+          "fighter_a_price": -245,
+          "fighter_b_price": 205
+        },
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-03T06:16:54Z",
+          "fighter_a_price": -235,
+          "fighter_b_price": 197
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-03T06:16:51Z",
+          "fighter_a_price": -235,
           "fighter_b_price": 190
+        },
+        {
+          "sportsbook": "Bally Bet",
+          "last_update": "2026-12-03T06:18:15Z",
+          "fighter_a_price": -240,
+          "fighter_b_price": 188
+        },
+        {
+          "sportsbook": "betPARX",
+          "last_update": "2026-12-03T06:17:50Z",
+          "fighter_a_price": -240,
+          "fighter_b_price": 188
+        },
+        {
+          "sportsbook": "BetRivers",
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -240,
+          "fighter_b_price": 188
+        },
+        {
+          "sportsbook": "Hard Rock Bet",
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -240,
+          "fighter_b_price": 190
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-03T06:18:16Z",
+          "fighter_a_price": -250,
+          "fighter_b_price": 180
         }
       ]
     }
