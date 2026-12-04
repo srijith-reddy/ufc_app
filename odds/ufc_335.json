@@ -2,7 +2,7 @@
   "event": 335,
   "event_id": "ufc-335",
   "event_number": 335,
-  "scraped_at": "2026-12-03T06:18:44.767316",
+  "scraped_at": "2026-12-04T14:22:12.152611",
   "source": "https://the-odds-api.com",
   "odds": {
     "charles oliveira": [
@@ -10,12 +10,10 @@
       -161,
       -155,
       -142,
-      -140,
-      -135
+      -140
     ],
     "diego lopes": [
       110,
-      116,
       120,
       123,
       125,
@@ -23,31 +21,67 @@
       130
     ],
     "brandon moreno": [
+      -250,
+      -235,
       -225,
       -220
     ],
     "charles johnson": [
-      185
+      180,
+      185,
+      190
     ],
     "kyler phillips": [
+      210,
       225,
-      228
+      228,
+      235
     ],
     "ethyn ewing": [
+      -303,
+      -290,
       -278,
       -275
     ],
+    "chase hooper": [
+      167,
+      193
+    ],
+    "chris padilla": [
+      -233,
+      -230
+    ],
+    "chris gutierrez": [
+      242,
+      269
+    ],
+    "cody haddon": [
+      -357,
+      -330
+    ],
+    "quentin pasley": [
+      -370,
+      -350
+    ],
+    "junior tafa": [
+      250,
+      284
+    ],
     "jacqueline cavalcanti": [
+      112,
       120
     ],
     "michelle montague": [
+      -152,
       -140
     ],
-    "quentin pasley": [
-      -400
+    "roque conceicao": [
+      -256,
+      -240
     ],
-    "junior tafa": [
-      319
+    "nilson rojas": [
+      184,
+      201
     ]
   },
   "books": {
@@ -57,61 +91,61 @@
       "quotes": [
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-03T06:18:04Z",
+          "last_update": "2026-12-04T14:21:45Z",
           "fighter_a_price": -142,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-03T06:16:54Z",
-          "fighter_a_price": -135,
-          "fighter_b_price": 116
+          "last_update": "2026-12-04T14:13:32Z",
+          "fighter_a_price": -140,
+          "fighter_b_price": 120
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-03T06:18:16Z",
+          "last_update": "2026-12-04T14:21:24Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-03T06:17:50Z",
+          "last_update": "2026-12-04T14:21:54Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-03T06:18:15Z",
+          "last_update": "2026-12-04T14:20:01Z",
           "fighter_a_price": -155,
           "fighter_b_price": 123
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-03T06:18:16Z",
+          "last_update": "2026-12-04T14:21:23Z",
           "fighter_a_price": -155,
           "fighter_b_price": 125
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-03T06:18:15Z",
+          "last_update": "2026-12-04T14:22:11Z",
           "fighter_a_price": -162,
           "fighter_b_price": 126
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-03T06:18:16Z",
+          "last_update": "2026-12-04T14:21:54Z",
           "fighter_a_price": -161,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2026-12-03T06:18:00Z",
+          "last_update": "2026-12-04T14:22:10Z",
           "fighter_a_price": -140,
           "fighter_b_price": 110
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-03T06:18:39Z",
+          "last_update": "2026-12-04T14:21:34Z",
           "fighter_a_price": -155,
           "fighter_b_price": 130
         }
@@ -123,15 +157,27 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-03T06:16:54Z",
+          "last_update": "2026-12-04T14:13:32Z",
           "fighter_a_price": -220,
           "fighter_b_price": 185
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-03T06:18:04Z",
+          "last_update": "2026-12-04T14:21:45Z",
           "fighter_a_price": -225,
           "fighter_b_price": 185
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": -250,
+          "fighter_b_price": 180
+        },
+        {
+          "sportsbook": "theScore Bet",
+          "last_update": "2026-12-04T14:21:34Z",
+          "fighter_a_price": -235,
+          "fighter_b_price": 190
         }
       ]
     },
@@ -141,27 +187,63 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-03T06:16:54Z",
+          "last_update": "2026-12-04T14:13:32Z",
           "fighter_a_price": 228,
           "fighter_b_price": -275
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-03T06:18:04Z",
+          "last_update": "2026-12-04T14:21:45Z",
           "fighter_a_price": 225,
           "fighter_b_price": -278
+        },
+        {
+          "sportsbook": "theScore Bet",
+          "last_update": "2026-12-04T14:21:34Z",
+          "fighter_a_price": 235,
+          "fighter_b_price": -290
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": 210,
+          "fighter_b_price": -303
         }
       ]
     },
-    "jacqueline cavalcanti-vs-michelle montague": {
-      "fighter_a": "JACQUELINE CAVALCANTI",
-      "fighter_b": "MICHELLE MONTAGUE",
+    "chase hooper-vs-chris padilla": {
+      "fighter_a": "CHASE HOOPER",
+      "fighter_b": "CHRIS PADILLA",
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-03T06:16:54Z",
-          "fighter_a_price": 120,
-          "fighter_b_price": -140
+          "last_update": "2026-12-04T14:13:32Z",
+          "fighter_a_price": 193,
+          "fighter_b_price": -230
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": 167,
+          "fighter_b_price": -233
+        }
+      ]
+    },
+    "chris gutierrez-vs-cody haddon": {
+      "fighter_a": "CHRIS GUTIERREZ",
+      "fighter_b": "CODY HADDON",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-04T14:13:32Z",
+          "fighter_a_price": 269,
+          "fighter_b_price": -330
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": 242,
+          "fighter_b_price": -357
         }
       ]
     },
@@ -171,9 +253,51 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-03T06:16:54Z",
-          "fighter_a_price": -400,
-          "fighter_b_price": 319
+          "last_update": "2026-12-04T14:13:32Z",
+          "fighter_a_price": -350,
+          "fighter_b_price": 284
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": -370,
+          "fighter_b_price": 250
+        }
+      ]
+    },
+    "jacqueline cavalcanti-vs-michelle montague": {
+      "fighter_a": "JACQUELINE CAVALCANTI",
+      "fighter_b": "MICHELLE MONTAGUE",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-04T14:13:32Z",
+          "fighter_a_price": 120,
+          "fighter_b_price": -140
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": 112,
+          "fighter_b_price": -152
+        }
+      ]
+    },
+    "roque conceicao-vs-nilson rojas": {
+      "fighter_a": "ROQUE CONCEICAO",
+      "fighter_b": "NILSON ROJAS",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-04T14:13:32Z",
+          "fighter_a_price": -240,
+          "fighter_b_price": 201
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-04T14:21:54Z",
+          "fighter_a_price": -256,
+          "fighter_b_price": 184
         }
       ]
     }
