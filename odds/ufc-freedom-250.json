@@ -2,7 +2,7 @@
   "event": "ufc-freedom-250",
   "event_id": "ufc-freedom-250",
   "event_number": null,
-  "scraped_at": "2026-12-12T21:36:40.714751",
+  "scraped_at": "2026-12-13T20:57:18.859241",
   "source": "https://the-odds-api.com",
   "odds": {
     "ilia topuria": [
@@ -10,6 +10,12 @@
     ],
     "justin gaethje": [
       210
+    ],
+    "alex pereira": [
+      186
+    ],
+    "ciryl gane": [
+      -220
     ]
   },
   "books": {
@@ -19,9 +25,21 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-12T21:34:56Z",
+          "last_update": "2026-12-13T20:55:20Z",
           "fighter_a_price": -250,
           "fighter_b_price": 210
+        }
+      ]
+    },
+    "alex pereira-vs-ciryl gane": {
+      "fighter_a": "ALEX PEREIRA",
+      "fighter_b": "CIRYL GANE",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-13T20:55:20Z",
+          "fighter_a_price": 186,
+          "fighter_b_price": -220
         }
       ]
     }
