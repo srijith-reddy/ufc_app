@@ -2,7 +2,7 @@
   "event": "ufc-freedom-250",
   "event_id": "ufc-freedom-250",
   "event_number": null,
-  "scraped_at": "2026-12-21T14:19:29.975939",
+  "scraped_at": "2026-12-22T13:31:41.038305",
   "source": "https://the-odds-api.com",
   "odds": {
     "ilia topuria": [
@@ -25,7 +25,7 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-21T14:18:18Z",
+          "last_update": "2026-12-22T13:31:24Z",
           "fighter_a_price": -250,
           "fighter_b_price": 210
         }
@@ -37,7 +37,7 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-21T14:18:18Z",
+          "last_update": "2026-12-22T13:31:24Z",
           "fighter_a_price": 186,
           "fighter_b_price": -220
         }
