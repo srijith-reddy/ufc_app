@@ -1,0 +1,179 @@
+{
+  "event": 336,
+  "event_id": "ufc-336",
+  "event_number": 336,
+  "scraped_at": "2026-12-23T13:09:25.753711",
+  "source": "https://the-odds-api.com",
+  "odds": {
+    "joshua van": [
+      -150,
+      -148,
+      -145,
+      -141,
+      -140,
+      -138,
+      -132,
+      -130
+    ],
+    "manel kape": [
+      104,
+      105,
+      107,
+      108,
+      120,
+      124
+    ],
+    "carlos prates": [
+      -189,
+      -185,
+      -184,
+      -182,
+      -180,
+      -175,
+      -172,
+      -170
+    ],
+    "michael morales": [
+      138,
+      140,
+      142,
+      145,
+      146,
+      154
+    ]
+  },
+  "books": {
+    "joshua van-vs-manel kape": {
+      "fighter_a": "JOSHUA VAN",
+      "fighter_b": "MANEL KAPE",
+      "quotes": [
+        {
+          "sportsbook": "DraftKings",
+          "last_update": "2026-12-23T13:08:28Z",
+          "fighter_a_price": -148,
+          "fighter_b_price": 124
+        },
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-23T13:08:26Z",
+          "fighter_a_price": -145,
+          "fighter_b_price": 124
+        },
+        {
+          "sportsbook": "Bally Bet",
+          "last_update": "2026-12-23T13:07:06Z",
+          "fighter_a_price": -132,
+          "fighter_b_price": 107
+        },
+        {
+          "sportsbook": "BetRivers",
+          "last_update": "2026-12-23T13:09:08Z",
+          "fighter_a_price": -132,
+          "fighter_b_price": 107
+        },
+        {
+          "sportsbook": "betPARX",
+          "last_update": "2026-12-23T13:08:28Z",
+          "fighter_a_price": -132,
+          "fighter_b_price": 107
+        },
+        {
+          "sportsbook": "Hard Rock Bet",
+          "last_update": "2026-12-23T13:08:29Z",
+          "fighter_a_price": -130,
+          "fighter_b_price": 105
+        },
+        {
+          "sportsbook": "FanDuel",
+          "last_update": "2026-12-23T13:09:17Z",
+          "fighter_a_price": -138,
+          "fighter_b_price": 108
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-23T13:08:47Z",
+          "fighter_a_price": -141,
+          "fighter_b_price": 104
+        },
+        {
+          "sportsbook": "BetAnything",
+          "last_update": "2026-12-23T13:09:07Z",
+          "fighter_a_price": -150,
+          "fighter_b_price": 120
+        },
+        {
+          "sportsbook": "theScore Bet",
+          "last_update": "2026-12-23T13:08:37Z",
+          "fighter_a_price": -140,
+          "fighter_b_price": 120
+        }
+      ]
+    },
+    "carlos prates-vs-michael morales": {
+      "fighter_a": "CARLOS PRATES",
+      "fighter_b": "MICHAEL MORALES",
+      "quotes": [
+        {
+          "sportsbook": "DraftKings",
+          "last_update": "2026-12-23T13:08:28Z",
+          "fighter_a_price": -185,
+          "fighter_b_price": 154
+        },
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-23T13:08:26Z",
+          "fighter_a_price": -172,
+          "fighter_b_price": 146
+        },
+        {
+          "sportsbook": "betPARX",
+          "last_update": "2026-12-23T13:08:28Z",
+          "fighter_a_price": -182,
+          "fighter_b_price": 145
+        },
+        {
+          "sportsbook": "BetRivers",
+          "last_update": "2026-12-23T13:09:08Z",
+          "fighter_a_price": -182,
+          "fighter_b_price": 145
+        },
+        {
+          "sportsbook": "Bally Bet",
+          "last_update": "2026-12-23T13:07:06Z",
+          "fighter_a_price": -182,
+          "fighter_b_price": 145
+        },
+        {
+          "sportsbook": "Hard Rock Bet",
+          "last_update": "2026-12-23T13:08:29Z",
+          "fighter_a_price": -180,
+          "fighter_b_price": 145
+        },
+        {
+          "sportsbook": "FanDuel",
+          "last_update": "2026-12-23T13:09:17Z",
+          "fighter_a_price": -184,
+          "fighter_b_price": 142
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2026-12-23T13:08:47Z",
+          "fighter_a_price": -189,
+          "fighter_b_price": 138
+        },
+        {
+          "sportsbook": "BetAnything",
+          "last_update": "2026-12-23T13:09:07Z",
+          "fighter_a_price": -170,
+          "fighter_b_price": 140
+        },
+        {
+          "sportsbook": "theScore Bet",
+          "last_update": "2026-12-23T13:08:37Z",
+          "fighter_a_price": -175,
+          "fighter_b_price": 145
+        }
+      ]
+    }
+  }
+}
