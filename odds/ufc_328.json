@@ -2,7 +2,7 @@
   "event": 328,
   "event_id": "ufc-328",
   "event_number": 328,
-  "scraped_at": "2026-12-24T13:17:45.161699",
+  "scraped_at": "2026-12-25T13:06:18.073675",
   "source": "https://the-odds-api.com",
   "odds": {
     "khamzat chimaev": [
@@ -19,7 +19,7 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-24T13:16:43Z",
+          "last_update": "2026-12-25T13:05:43Z",
           "fighter_a_price": -205,
           "fighter_b_price": 175
         }
