@@ -2,7 +2,7 @@
   "event": "ufc-fight-night-january-23-2027",
   "event_id": "ufc-fight-night-january-23-2027",
   "event_number": null,
-  "scraped_at": "2026-12-25T13:06:18.085114",
+  "scraped_at": "2026-12-26T12:29:24.990055",
   "source": "https://the-odds-api.com",
   "odds": {
     "sean brady": [
@@ -32,67 +32,67 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-25T13:05:43Z",
+          "last_update": "2026-12-26T12:28:47Z",
           "fighter_a_price": 124,
           "fighter_b_price": -145
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2026-12-25T13:06:07Z",
+          "last_update": "2026-12-26T12:28:26Z",
           "fighter_a_price": 116,
           "fighter_b_price": -156
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-25T13:05:40Z",
+          "last_update": "2026-12-26T12:29:11Z",
           "fighter_a_price": 124,
           "fighter_b_price": -148
         },
         {
           "sportsbook": "BetUS",
-          "last_update": "2026-12-25T13:05:53Z",
+          "last_update": "2026-12-26T12:29:12Z",
           "fighter_a_price": 122,
           "fighter_b_price": -145
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-25T13:05:36Z",
+          "last_update": "2026-12-26T12:29:13Z",
           "fighter_a_price": 135,
           "fighter_b_price": -160
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2026-12-25T13:04:08Z",
+          "last_update": "2026-12-26T12:27:34Z",
           "fighter_a_price": 120,
           "fighter_b_price": -157
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2026-12-25T13:06:06Z",
+          "last_update": "2026-12-26T12:28:39Z",
           "fighter_a_price": 120,
           "fighter_b_price": -157
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2026-12-25T13:06:06Z",
+          "last_update": "2026-12-26T12:29:20Z",
           "fighter_a_price": 120,
           "fighter_b_price": -157
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2026-12-25T13:05:16Z",
+          "last_update": "2026-12-26T12:28:57Z",
           "fighter_a_price": 120,
           "fighter_b_price": -155
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2026-12-25T13:05:47Z",
+          "last_update": "2026-12-26T12:28:51Z",
           "fighter_a_price": 128,
           "fighter_b_price": -164
         },
         {
           "sportsbook": "BetMGM",
-          "last_update": "2026-12-25T13:05:53Z",
+          "last_update": "2026-12-26T12:28:19Z",
           "fighter_a_price": 125,
           "fighter_b_price": -165
         }
