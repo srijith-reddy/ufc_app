@@ -1,0 +1,45 @@
+{
+  "event": "ufc-fight-night-january-16-2027",
+  "event_id": "ufc-fight-night-january-16-2027",
+  "event_number": null,
+  "scraped_at": "2026-12-29T14:36:21.795593",
+  "source": "https://the-odds-api.com",
+  "odds": {
+    "daniel rodriguez": [
+      350,
+      387,
+      425
+    ],
+    "roberto soldic": [
+      -650,
+      -550,
+      -500
+    ]
+  },
+  "books": {
+    "daniel rodriguez-vs-roberto soldic": {
+      "fighter_a": "DANIEL RODRIGUEZ",
+      "fighter_b": "ROBERTO SOLDI\u0106",
+      "quotes": [
+        {
+          "sportsbook": "BetOnline.ag",
+          "last_update": "2026-12-29T14:35:48Z",
+          "fighter_a_price": 387,
+          "fighter_b_price": -500
+        },
+        {
+          "sportsbook": "theScore Bet",
+          "last_update": "2026-12-29T14:35:12Z",
+          "fighter_a_price": 425,
+          "fighter_b_price": -650
+        },
+        {
+          "sportsbook": "BetMGM",
+          "last_update": "2026-12-29T14:36:02Z",
+          "fighter_a_price": 350,
+          "fighter_b_price": -550
+        }
+      ]
+    }
+  }
+}
