@@ -2,17 +2,19 @@
   "event": "ufc-fight-night-january-16-2027",
   "event_id": "ufc-fight-night-january-16-2027",
   "event_number": null,
-  "scraped_at": "2026-12-31T13:56:25.258447",
+  "scraped_at": "2027-01-01T14:33:00.486900",
   "source": "https://the-odds-api.com",
   "odds": {
     "daniel rodriguez": [
       350,
       455,
+      460,
       475,
       550
     ],
     "roberto soldic": [
       -800,
+      -769,
       -750,
       -625,
       -550
@@ -25,27 +27,33 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2026-12-31T13:55:32Z",
+          "last_update": "2027-01-01T14:30:40Z",
           "fighter_a_price": 550,
           "fighter_b_price": -800
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2026-12-31T13:55:50Z",
+          "last_update": "2027-01-01T14:32:17Z",
           "fighter_a_price": 475,
           "fighter_b_price": -750
         },
         {
           "sportsbook": "BetMGM",
-          "last_update": "2026-12-31T13:55:42Z",
+          "last_update": "2027-01-01T14:32:14Z",
           "fighter_a_price": 350,
           "fighter_b_price": -550
         },
         {
           "sportsbook": "DraftKings",
-          "last_update": "2026-12-31T13:56:24Z",
+          "last_update": "2027-01-01T14:32:48Z",
           "fighter_a_price": 455,
           "fighter_b_price": -625
+        },
+        {
+          "sportsbook": "Betwhale",
+          "last_update": "2027-01-01T14:32:48Z",
+          "fighter_a_price": 460,
+          "fighter_b_price": -769
         }
       ]
     }
