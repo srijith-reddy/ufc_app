@@ -2,7 +2,7 @@
   "event": 336,
   "event_id": "ufc-336",
   "event_number": 336,
-  "scraped_at": "2027-01-01T14:33:00.461253",
+  "scraped_at": "2027-01-02T13:03:25.064792",
   "source": "https://the-odds-api.com",
   "odds": {
     "joshua van": [
@@ -27,15 +27,14 @@
       -182,
       -180,
       -175,
-      -170
+      -170,
+      -165
     ],
     "michael morales": [
       138,
       140,
       142,
-      145,
-      150,
-      153
+      145
     ]
   },
   "books": {
@@ -45,61 +44,61 @@
       "quotes": [
         {
           "sportsbook": "DraftKings",
-          "last_update": "2027-01-01T14:32:48Z",
+          "last_update": "2027-01-02T13:03:11Z",
           "fighter_a_price": -142,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2027-01-01T14:30:40Z",
+          "last_update": "2027-01-02T13:02:46Z",
           "fighter_a_price": -142,
           "fighter_b_price": 121
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2027-01-01T14:32:22Z",
+          "last_update": "2027-01-02T13:02:07Z",
           "fighter_a_price": -143,
           "fighter_b_price": 116
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2027-01-01T14:32:51Z",
+          "last_update": "2027-01-02T13:03:12Z",
           "fighter_a_price": -143,
           "fighter_b_price": 116
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2027-01-01T14:31:20Z",
+          "last_update": "2027-01-02T13:02:21Z",
           "fighter_a_price": -143,
           "fighter_b_price": 116
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2027-01-01T14:32:27Z",
+          "last_update": "2027-01-02T13:02:21Z",
           "fighter_a_price": -145,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2027-01-01T14:32:47Z",
+          "last_update": "2027-01-02T13:03:22Z",
           "fighter_a_price": -138,
           "fighter_b_price": 108
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2027-01-01T14:32:48Z",
+          "last_update": "2027-01-02T13:02:55Z",
           "fighter_a_price": -149,
           "fighter_b_price": 110
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2027-01-01T14:32:30Z",
+          "last_update": "2027-01-02T13:02:43Z",
           "fighter_a_price": -150,
           "fighter_b_price": 120
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2027-01-01T14:32:17Z",
+          "last_update": "2027-01-02T13:03:06Z",
           "fighter_a_price": -140,
           "fighter_b_price": 120
         }
@@ -111,61 +110,61 @@
       "quotes": [
         {
           "sportsbook": "DraftKings",
-          "last_update": "2027-01-01T14:32:48Z",
-          "fighter_a_price": -180,
-          "fighter_b_price": 150
+          "last_update": "2027-01-02T13:03:11Z",
+          "fighter_a_price": -170,
+          "fighter_b_price": 142
         },
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2027-01-01T14:30:40Z",
-          "fighter_a_price": -180,
-          "fighter_b_price": 153
+          "last_update": "2027-01-02T13:02:46Z",
+          "fighter_a_price": -165,
+          "fighter_b_price": 140
         },
         {
           "sportsbook": "betPARX",
-          "last_update": "2027-01-01T14:31:20Z",
+          "last_update": "2027-01-02T13:02:21Z",
           "fighter_a_price": -182,
           "fighter_b_price": 145
         },
         {
           "sportsbook": "BetRivers",
-          "last_update": "2027-01-01T14:32:51Z",
+          "last_update": "2027-01-02T13:03:12Z",
           "fighter_a_price": -182,
           "fighter_b_price": 145
         },
         {
           "sportsbook": "Bally Bet",
-          "last_update": "2027-01-01T14:32:22Z",
+          "last_update": "2027-01-02T13:02:07Z",
           "fighter_a_price": -182,
           "fighter_b_price": 145
         },
         {
           "sportsbook": "Hard Rock Bet",
-          "last_update": "2027-01-01T14:32:27Z",
+          "last_update": "2027-01-02T13:02:21Z",
           "fighter_a_price": -180,
           "fighter_b_price": 145
         },
         {
           "sportsbook": "FanDuel",
-          "last_update": "2027-01-01T14:32:47Z",
+          "last_update": "2027-01-02T13:03:22Z",
           "fighter_a_price": -184,
           "fighter_b_price": 142
         },
         {
           "sportsbook": "Betwhale",
-          "last_update": "2027-01-01T14:32:48Z",
+          "last_update": "2027-01-02T13:02:55Z",
           "fighter_a_price": -189,
           "fighter_b_price": 138
         },
         {
           "sportsbook": "BetAnything",
-          "last_update": "2027-01-01T14:32:30Z",
+          "last_update": "2027-01-02T13:02:43Z",
           "fighter_a_price": -170,
           "fighter_b_price": 140
         },
         {
           "sportsbook": "theScore Bet",
-          "last_update": "2027-01-01T14:32:17Z",
+          "last_update": "2027-01-02T13:03:06Z",
           "fighter_a_price": -175,
           "fighter_b_price": 145
         }

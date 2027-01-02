@@ -2,7 +2,7 @@
   "event": "ufc-freedom-250",
   "event_id": "ufc-freedom-250",
   "event_number": null,
-  "scraped_at": "2027-01-01T14:33:00.469797",
+  "scraped_at": "2027-01-02T13:03:25.069897",
   "source": "https://the-odds-api.com",
   "odds": {
     "alex pereira": [
@@ -19,7 +19,7 @@
       "quotes": [
         {
           "sportsbook": "BetOnline.ag",
-          "last_update": "2027-01-01T14:30:40Z",
+          "last_update": "2027-01-02T13:02:45Z",
           "fighter_a_price": 186,
           "fighter_b_price": -220
         }
